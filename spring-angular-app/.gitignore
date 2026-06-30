@@ -1,0 +1,17 @@
+# Build output copied into the Spring Boot JAR
+backend/src/main/resources/static/*
+!backend/src/main/resources/static/.gitkeep
+
+# Frontend
+frontend/node/
+frontend/node_modules/
+frontend/dist/
+frontend/.angular/
+
+# Maven
+target/
+
+# IDE
+.idea/
+*.iml
+.vscode/
